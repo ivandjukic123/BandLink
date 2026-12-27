@@ -1,0 +1,5 @@
+project_id = "bandlink"
+
+[functions.import-repertoire]
+# PostgREST verifies the user's token and membership before any paid AI request.
+verify_jwt = false
